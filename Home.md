@@ -33,7 +33,7 @@ Access Token Page
 
 
 And in the "Settings" tab, place the "Message endpoint" as the service termination on your server:
-https://www.mondomaine.fr/monbot/api/messages
+https://www.mydomain.us/mybot/api/messages
 
 
 That's all. Enjoy !
