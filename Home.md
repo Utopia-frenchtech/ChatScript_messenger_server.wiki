@@ -38,8 +38,3 @@ https://www.mydomain.us/mybot/api/messages
 
 That's all. Enjoy !
 
-
-
-
-Do not hesitate to comment, specify and develop this documentation.
-Contact: contact at utopia-french.tech
